@@ -1,0 +1,27 @@
+ManchuSyriac — original documentation and illustrations
+Copyright (c) 2026 Ziqi Zhou and contributors
+SPDX-License-Identifier: CC-BY-4.0
+
+The original orthographic descriptions, prose, tables and illustrative material
+in README.md, AGENTS.md, CHANGELOG.md, docs/ and examples/ are licensed under
+the Creative Commons Attribution 4.0 International Public License (CC BY 4.0).
+
+Full terms (including the disclaimer of warranties and limitation of liability)
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+When sharing or adapting that material, credit Ziqi Zhou and contributors,
+link to the original project and license, retain supplied notices and indicate
+changes. A suggested credit is
+
+ManchuSyriac by Ziqi Zhou and contributors
+https://github.com/Gs-Linguashop/ManchuSyriac
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+The software, its runtime data, code examples, test fixtures, tests and
+automation are under the MIT License in LICENSE. Existing third-party material,
+including the source passage used for the preface, retains its own status.
+
+You are welcome to use, teach, adapt and independently implement the writing
+system. Acknowledgment of the project for using the system is appreciated.
+The project imposes no licensing requirements on your own transcribed texts.
+Rights in underlying works remain with their respective holders.

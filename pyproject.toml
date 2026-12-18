@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manchu-syriac"
+version = "0.1.0"
+description = "Foholon Syriac transcription of Möllendorff Latin Manchu"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Gs-Linguashop and contributors"}]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Gs-Linguashop/ManchuSyriac"
+
+[project.scripts]
+manchu-syriac = "manchu_syriac.__main__:main"
+
+[tool.setuptools]
+packages = ["manchu_syriac"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+manchu_syriac = ["data/*.json"]

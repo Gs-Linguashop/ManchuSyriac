@@ -1,0 +1,24 @@
+{
+  "foreign_default": "full",
+  "foreign_words": {
+    "Cing": {},
+    "Wen": {},
+    "Ki": {},
+    "Meng": {},
+    "Šeo": {},
+    "Ping": {},
+    "siyan": {},
+    "šeng": {},
+    "Hūwaliyasun": {},
+    "Tob": {},
+    "Dzo": {},
+    "Jung": {},
+    "Tang": {},
+    "Ming": {},
+    "Yuwan": {},
+    "Cheng": {
+      "mode": "full",
+      "reading": "Ceng"
+    }
+  }
+}

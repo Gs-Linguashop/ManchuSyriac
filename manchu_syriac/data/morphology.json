@@ -1,0 +1,1451 @@
+{
+  "schema_version": 1,
+  "suffixes": {
+    "be": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "bi": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "bu": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "ca": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "ce": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "ci": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "cibe": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "cina": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "co": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "cuka": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "cuke": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "cuko": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "dari": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "de": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "fi": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "giyan": {
+      "role": "lexical",
+      "harmonic": true,
+      "has_o_form": false
+    },
+    "giyen": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "ha": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "he": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "ho": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "hun": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "i": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "ka": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "kan": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "ke": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "ken": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "kina": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "ko": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "kon": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "kū": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "la": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "le": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "lo": {
+      "role": "lexical",
+      "harmonic": true
+    },
+    "mbi": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "me": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "ngge": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "ningge": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "o": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "pi": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "ra": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "re": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "ro": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "sa": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "se": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "sire": {
+      "role": "grammatical",
+      "harmonic": false
+    },
+    "so": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "ta": {
+      "role": "grammatical",
+      "harmonic": true
+    },
+    "te": {
+      "role": "grammatical",
+      "harmonic": true
+    }
+  },
+  "particles": [
+    "tome",
+    "ume"
+  ],
+  "attached_particles": {
+    "arambio": {
+      "stem": "arambi",
+      "particle": "o"
+    },
+    "bio": {
+      "stem": "bi",
+      "particle": "o"
+    },
+    "semeo": {
+      "stem": "seme",
+      "particle": "o"
+    },
+    "ursei": {
+      "stem": "urse",
+      "particle": "i"
+    }
+  },
+  "words": {
+    "acabume": {
+      "root": "acabu",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "adame": {
+      "root": "ada",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-04"
+      ]
+    },
+    "afame": {
+      "root": "afa",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-04"
+      ]
+    },
+    "akūngge": {
+      "root": "akū",
+      "suffixes": [
+        "ngge"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "alacina": {
+      "root": "ala",
+      "suffixes": [
+        "cina"
+      ],
+      "examples": [
+        "dangse-102-25"
+      ]
+    },
+    "alime": {
+      "root": "ali",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-06"
+      ]
+    },
+    "aliyabime": {
+      "root": "aliya",
+      "suffixes": [
+        "bi",
+        "me"
+      ],
+      "examples": [
+        "huabi-23"
+      ]
+    },
+    "aname": {
+      "root": "ana",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-03"
+      ]
+    },
+    "arame": {
+      "root": "ara",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-22"
+      ]
+    },
+    "baime": {
+      "root": "bai",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-30"
+      ]
+    },
+    "baire": {
+      "root": "bai",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "huabi-18"
+      ]
+    },
+    "banjire": {
+      "root": "banji",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "dangse-101-18"
+      ]
+    },
+    "barabume": {
+      "root": "barabu",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-07"
+      ]
+    },
+    "bedererakū": {
+      "root": "bedere",
+      "suffixes": [
+        "ra",
+        "kū"
+      ],
+      "examples": [
+        "huabi-26"
+      ]
+    },
+    "benjirakūci": {
+      "root": "benji",
+      "suffixes": [
+        "ra",
+        "kū",
+        "ci"
+      ],
+      "examples": [
+        "dangse-102-34"
+      ]
+    },
+    "bicibe": {
+      "root": "bi",
+      "suffixes": [
+        "cibe"
+      ]
+    },
+    "bicina": {
+      "root": "bi",
+      "suffixes": [
+        "cina"
+      ],
+      "examples": [
+        "dangse-101-39"
+      ]
+    },
+    "bime": {
+      "root": "bi",
+      "suffixes": [
+        "me"
+      ]
+    },
+    "bisire": {
+      "root": "bi",
+      "suffixes": [
+        "sire"
+      ]
+    },
+    "biyalame": {
+      "root": "biyala",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "bucecina": {
+      "root": "buce",
+      "suffixes": [
+        "cina"
+      ],
+      "examples": [
+        "dangse-101-33"
+      ]
+    },
+    "bukdame": {
+      "root": "bukda",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-17"
+      ]
+    },
+    "calabure": {
+      "root": "calabu",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "cifame": {
+      "root": "cifa",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-03"
+      ]
+    },
+    "curgindure": {
+      "root": "curgindu",
+      "suffixes": [
+        "re"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-21"
+      ]
+    },
+    "dahame": {
+      "root": "daha",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-29"
+      ]
+    },
+    "dalime": {
+      "root": "dali",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-08"
+      ]
+    },
+    "deribuhangge": {
+      "root": "deribu",
+      "suffixes": [
+        "ha",
+        "ngge"
+      ],
+      "examples": [
+        "huabi-34"
+      ]
+    },
+    "donjiha": {
+      "root": "donji",
+      "suffixes": [
+        "ha"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-20",
+        "huabi-35"
+      ]
+    },
+    "donjime": {
+      "root": "donji",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-23"
+      ]
+    },
+    "donjinjihabi": {
+      "root": "donjinji",
+      "suffixes": [
+        "ha",
+        "bi"
+      ],
+      "suffix_roles": [
+        "grammatical",
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-27"
+      ]
+    },
+    "donjire": {
+      "root": "donji",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "huabi-26"
+      ]
+    },
+    "doobure": {
+      "root": "doobu",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "doome": {
+      "root": "doo",
+      "suffixes": [
+        "me"
+      ]
+    },
+    "dosika": {
+      "root": "dosi",
+      "suffixes": [
+        "ka"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-09"
+      ]
+    },
+    "dosimbure": {
+      "root": "dosimbu",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "dosime": {
+      "root": "dosi",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-46"
+      ]
+    },
+    "dosinara": {
+      "root": "dosina",
+      "suffixes": [
+        "ra"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "dosirakūngge": {
+      "root": "dosi",
+      "suffixes": [
+        "ra",
+        "kū",
+        "ngge"
+      ],
+      "suffix_roles": [
+        "grammatical",
+        "grammatical",
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-35"
+      ]
+    },
+    "dosire": {
+      "root": "dosi",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "huabi-03"
+      ]
+    },
+    "ekiyehun": {
+      "root": "ekiye",
+      "suffixes": [
+        "hun"
+      ]
+    },
+    "ergingge": {
+      "root": "ergi",
+      "suffixes": [
+        "ngge"
+      ]
+    },
+    "erindari": {
+      "root": "erin",
+      "suffixes": [
+        "dari"
+      ]
+    },
+    "faitame": {
+      "root": "faita",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-09"
+      ]
+    },
+    "ferguwecuke": {
+      "root": "ferguwe",
+      "suffixes": [
+        "cuke"
+      ]
+    },
+    "folobuha": {
+      "root": "folobu",
+      "suffixes": [
+        "ha"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "fonjicina": {
+      "root": "fonji",
+      "suffixes": [
+        "cina"
+      ],
+      "examples": [
+        "dangse-102-31"
+      ]
+    },
+    "fonjiha": {
+      "root": "fonji",
+      "suffixes": [
+        "ha"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-24",
+        "huabi-29"
+      ]
+    },
+    "gaime": {
+      "root": "gai",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-32"
+      ]
+    },
+    "gajire": {
+      "root": "gaji",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "dangse-101-01"
+      ]
+    },
+    "gamame": {
+      "root": "gama",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-34"
+      ]
+    },
+    "gardame": {
+      "root": "garda",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-10"
+      ]
+    },
+    "genecina": {
+      "root": "gene",
+      "suffixes": [
+        "cina"
+      ],
+      "examples": [
+        "dangse-102-33"
+      ]
+    },
+    "giogiyan": {
+      "root": "gio",
+      "suffixes": [
+        "giyan"
+      ]
+    },
+    "girime": {
+      "root": "giri",
+      "suffixes": [
+        "me"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-22"
+      ]
+    },
+    "gisurecina": {
+      "root": "gisure",
+      "suffixes": [
+        "cina"
+      ],
+      "examples": [
+        "dangse-102-17"
+      ]
+    },
+    "gisurehangge": {
+      "root": "gisure",
+      "suffixes": [
+        "ha",
+        "ngge"
+      ],
+      "examples": [
+        "huabi-21"
+      ]
+    },
+    "gisurembi": {
+      "root": "gisu",
+      "suffixes": [
+        "re",
+        "mbi"
+      ],
+      "suffix_roles": [
+        "lexical",
+        "grammatical"
+      ]
+    },
+    "giyame": {
+      "root": "giya",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-17"
+      ]
+    },
+    "gocika": {
+      "root": "goci",
+      "suffixes": [
+        "ka"
+      ],
+      "examples": [
+        "dangse-102-15"
+      ]
+    },
+    "gocikangge": {
+      "root": "goci",
+      "suffixes": [
+        "ka",
+        "ngge"
+      ],
+      "examples": [
+        "dangse-102-48"
+      ]
+    },
+    "goidaha": {
+      "root": "goida",
+      "suffixes": [
+        "ha"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-05",
+        "huabi-26"
+      ]
+    },
+    "goidame": {
+      "root": "goida",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-26"
+      ]
+    },
+    "gosime": {
+      "root": "gosi",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-02"
+      ]
+    },
+    "gūnire": {
+      "root": "gūni",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "dangse-101-02"
+      ]
+    },
+    "halame": {
+      "root": "hala",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-23"
+      ]
+    },
+    "hirhame": {
+      "root": "hirha",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-18"
+      ]
+    },
+    "hūlame": {
+      "root": "hūla",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-26"
+      ]
+    },
+    "hūsutuleme": {
+      "root": "hūsutule",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "hūwalame": {
+      "root": "hūwala",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-14"
+      ]
+    },
+    "ibeburede": {
+      "root": "ibe",
+      "suffixes": [
+        "bu",
+        "re",
+        "de"
+      ]
+    },
+    "ibenerakū": {
+      "root": "ibene",
+      "suffixes": [
+        "ra",
+        "kū"
+      ],
+      "examples": [
+        "huabi-10"
+      ]
+    },
+    "ijaršame": {
+      "root": "ijarša",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-04"
+      ]
+    },
+    "ilgame": {
+      "root": "ilga",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-17"
+      ]
+    },
+    "ilganame": {
+      "root": "ilgana",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-22"
+      ]
+    },
+    "ilime": {
+      "root": "ili",
+      "suffixes": [
+        "me"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-26"
+      ]
+    },
+    "inenggidari": {
+      "root": "inenggi",
+      "suffixes": [
+        "dari"
+      ]
+    },
+    "jafame": {
+      "root": "jafa",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-04"
+      ]
+    },
+    "jakarame": {
+      "root": "jakara",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-31"
+      ]
+    },
+    "jibehun": {
+      "root": "jibe",
+      "suffixes": [
+        "hun"
+      ]
+    },
+    "jilidame": {
+      "root": "jilida",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-22"
+      ]
+    },
+    "jirgame": {
+      "root": "jirga",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-37"
+      ]
+    },
+    "jorime": {
+      "root": "jori",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-34"
+      ]
+    },
+    "kimcire": {
+      "root": "kimci",
+      "suffixes": [
+        "re"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-26"
+      ]
+    },
+    "manabume": {
+      "root": "manabu",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-15"
+      ]
+    },
+    "meterakū": {
+      "root": "mete",
+      "suffixes": [
+        "ra",
+        "kū"
+      ],
+      "status": "tentative",
+      "examples": [
+        "huabi-22"
+      ]
+    },
+    "morisa": {
+      "root": "mori",
+      "suffixes": [
+        "sa"
+      ]
+    },
+    "niowanggiyan": {
+      "root": "niowang",
+      "suffixes": [
+        "giyan"
+      ]
+    },
+    "nirume": {
+      "root": "niru",
+      "suffixes": [
+        "me"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-03"
+      ]
+    },
+    "nomulara": {
+      "root": "nomula",
+      "suffixes": [
+        "ra"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-07",
+        "huabi-24"
+      ]
+    },
+    "nota": {
+      "root": "no",
+      "suffixes": [
+        "ta"
+      ],
+      "examples": [
+        "huabi-15"
+      ]
+    },
+    "obuha": {
+      "root": "obu",
+      "suffixes": [
+        "ha"
+      ],
+      "examples": [
+        "dangse-101-02"
+      ]
+    },
+    "obure": {
+      "root": "obu",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "ohakū": {
+      "root": "o",
+      "suffixes": [
+        "ha",
+        "kū"
+      ],
+      "suffix_roles": [
+        "grammatical",
+        "grammatical"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "ojorakū": {
+      "root": "ojo",
+      "suffixes": [
+        "ra",
+        "kū"
+      ],
+      "examples": [
+        "dangse-102-37"
+      ]
+    },
+    "ojorakūngge": {
+      "root": "ojo",
+      "suffixes": [
+        "ra",
+        "kū",
+        "ngge"
+      ],
+      "suffix_roles": [
+        "grammatical",
+        "grammatical",
+        "grammatical"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "okdome": {
+      "root": "okdo",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-03"
+      ]
+    },
+    "olome": {
+      "root": "olo",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-22"
+      ]
+    },
+    "ome": {
+      "root": "o",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-08"
+      ]
+    },
+    "orita": {
+      "root": "ori",
+      "suffixes": [
+        "ta"
+      ],
+      "examples": [
+        "dangse-102-02"
+      ]
+    },
+    "sacime": {
+      "root": "saci",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-04"
+      ]
+    },
+    "sesulame": {
+      "root": "sesula",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-17"
+      ]
+    },
+    "sindame": {
+      "root": "sinda",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-35"
+      ]
+    },
+    "somime": {
+      "root": "somi",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-18"
+      ]
+    },
+    "sume": {
+      "root": "su",
+      "suffixes": [
+        "me"
+      ]
+    },
+    "sureken": {
+      "root": "sure",
+      "suffixes": [
+        "ken"
+      ]
+    },
+    "tacibure": {
+      "root": "tacibu",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "tacihiyame": {
+      "root": "tacihiya",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "tacime": {
+      "root": "taci",
+      "suffixes": [
+        "me"
+      ]
+    },
+    "tacire": {
+      "root": "taci",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "takūrame": {
+      "root": "takūra",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-04"
+      ]
+    },
+    "torhome": {
+      "root": "torho",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-07"
+      ]
+    },
+    "tubabe": {
+      "root": "tuba",
+      "suffixes": [
+        "be"
+      ],
+      "examples": [
+        "dangse-101-26"
+      ]
+    },
+    "tuwakiyame": {
+      "root": "tuwakiya",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-09"
+      ]
+    },
+    "tuwame": {
+      "root": "tuwa",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-05"
+      ]
+    },
+    "tūme": {
+      "root": "tū",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-13"
+      ]
+    },
+    "udame": {
+      "root": "uda",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-02"
+      ]
+    },
+    "ukame": {
+      "root": "uka",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-19"
+      ]
+    },
+    "ulhime": {
+      "root": "ulhi",
+      "suffixes": [
+        "me"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-29"
+      ]
+    },
+    "ulhire": {
+      "root": "ulhi",
+      "suffixes": [
+        "re"
+      ]
+    },
+    "umaiserakū": {
+      "root": "umaise",
+      "suffixes": [
+        "ra",
+        "kū"
+      ],
+      "status": "tentative",
+      "examples": [
+        "huabi-14"
+      ]
+    },
+    "wacihiyame": {
+      "root": "wacihiya",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-13"
+      ]
+    },
+    "wakalame": {
+      "root": "wakala",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-101-33"
+      ]
+    },
+    "wesihun": {
+      "root": "wesi",
+      "suffixes": [
+        "hun"
+      ]
+    },
+    "yabure": {
+      "root": "yabu",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "huabi-21"
+      ]
+    },
+    "yalure": {
+      "root": "yalu",
+      "suffixes": [
+        "re"
+      ],
+      "examples": [
+        "dangse-101-40"
+      ]
+    },
+    "yargiyalame": {
+      "root": "yargiyala",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "dangse-102-32"
+      ]
+    },
+    "yarhūdame": {
+      "root": "yarhūda",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "preface"
+      ]
+    },
+    "yarume": {
+      "root": "yaru",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-03"
+      ]
+    },
+    "yebelerakū": {
+      "root": "yebele",
+      "suffixes": [
+        "ra",
+        "kū"
+      ],
+      "examples": [
+        "huabi-15"
+      ]
+    },
+    "yobodome": {
+      "root": "yobodo",
+      "suffixes": [
+        "me"
+      ],
+      "examples": [
+        "huabi-14"
+      ]
+    },
+    "yongkiyaha": {
+      "root": "yongkiya",
+      "suffixes": [
+        "ha"
+      ],
+      "suffix_roles": [
+        "grammatical"
+      ],
+      "examples": [
+        "huabi-17"
+      ]
+    },
+    "yordohakū": {
+      "root": "yordo",
+      "suffixes": [
+        "ha",
+        "kū"
+      ],
+      "examples": [
+        "dangse-102-34"
+      ]
+    }
+  }
+}

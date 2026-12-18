@@ -1,0 +1,16 @@
+{
+  "foreign_default": "full",
+  "foreign_words": {
+    "siyan šeng": {"mode": "naturalized"},
+    "Paris": {"mode": "phonetic", "reading": "pari"},
+    "London": {"mode": "full", "reading": "london"},
+    "API": {"mode": "preserve"},
+    "New York": {"mode": "preserve"},
+    "Cheng": {"mode": "full", "reading": "Ceng"},
+    "ciyanši": {"mode": "full", "parts": [{"latin": "ciyan"}, {"latin": "ši", "chinese_syllable": true}]}
+  },
+  "occurrences": [
+    {"term": "Paris", "occurrence": 2, "mode": "custom", "syriac": "ܦ݁ܪ̣ܣ"},
+    {"term": "si", "occurrence": 2, "mode": "full", "chinese_syllable": true}
+  ]
+}

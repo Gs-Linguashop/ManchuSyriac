@@ -1,0 +1,11 @@
+{
+  "foreign_words": {
+    "sy": {"mode": "full", "chinese_syllable": true},
+    "ši": {"mode": "full", "chinese_syllable": true},
+    "niyangzi": {"mode": "full"},
+    "ciyanši": {"mode": "full", "parts": [
+      {"latin": "ciyan"},
+      {"latin": "ši", "chinese_syllable": true}
+    ]}
+  }
+}
